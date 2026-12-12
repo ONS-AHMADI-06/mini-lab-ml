@@ -1,0 +1,11 @@
+# Fins de ligne normalisées (Windows / Linux)
+* text=auto
+*.html text eol=lf
+*.js   text eol=lf
+*.md   text eol=lf
+*.css  text eol=lf
+
+# Fichiers binaires
+*.jpg   binary
+*.png   binary
+*.woff2 binary
