@@ -110,20 +110,27 @@ Puis ouvrir `index.html` dans Chrome, Edge ou Firefox (appuyer sur **F11** pour 
 
 ```text
 mini-lab-ml/
-├── index.html            # Page unique : styles, pages de présentation, écran de démonstration
-├── engine.js             # Moteur : dessin (Canvas), lecture étape par étape, navigation
-├── pages.js              # Pages d'introduction et de conclusion
-├── fam.js                # Page « Trois façons d'apprendre »
-├── nn.js                 # Réseau de neurones (propagation, rétropropagation, entraînement)
-├── modules/
-│   ├── regression.js     # Régressions univariée, multivariée, polynomiale, Ridge/Lasso
-│   ├── classification.js # KNN, arbre de décision, SVM
-│   ├── clustering.js     # K-means, clustering hiérarchique, DBSCAN
-│   ├── renforcement.js   # Q-learning
-│   ├── comparaison.js    # Comparaison des classifieurs
-│   └── fiches.js         # Textes : équations, variables, objectifs, code Python
-├── assets/               # Images des pages et polices
-└── docs/captures/        # Captures d'écran du README
+├── index.html                  # Point d'entrée : structure des pages
+├── css/
+│   └── style.css               # Toute la mise en forme (présentation + démonstrations)
+├── js/
+│   ├── engine.js               # Moteur : dessin Canvas, lecture étape par étape, navigation
+│   ├── pages.js                # Pages d'introduction, conclusion et remerciements
+│   ├── fam.js                  # Page « Trois façons d'apprendre »
+│   └── algorithmes/
+│       ├── regression.js       # Régressions univariée, multivariée, polynomiale, Ridge/Lasso
+│       ├── classification.js   # KNN, arbre de décision, SVM
+│       ├── reseau-neurones.js  # Réseau de neurones (propagation, rétropropagation)
+│       ├── clustering.js       # K-means, clustering hiérarchique, DBSCAN
+│       ├── renforcement.js     # Q-learning
+│       ├── comparaison.js      # Comparaison des classifieurs
+│       └── fiches.js           # Équations, variables, objectifs, code Python
+├── assets/
+│   ├── images/                 # Illustrations des pages de présentation
+│   └── fonts/                  # Polices embarquées (fonctionne hors ligne)
+├── docs/captures/              # Captures d'écran du README
+├── README.md
+└── LICENSE
 ```
 
 ---

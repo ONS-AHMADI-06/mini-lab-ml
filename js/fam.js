@@ -34,12 +34,12 @@ window.FAM = (() => {
     box.style.cssText = c.getAttribute('style');
     box.classList.remove('has-img');
     box.innerHTML = $('fz' + i).innerHTML + '<span class="fz-close">Cliquer pour réduire</span>';
-    // image de la famille si elle existe (assets/famille-1.jpg, -2, -3), sinon le schéma
+    // image de la famille si elle existe (assets/images/famille-1.jpg, -2, -3), sinon le schéma
     const art = box.querySelector('.fz-art'), svg = c.querySelector('svg').cloneNode(true), img = new Image(); svg.classList.remove('fc-svg');
     art.appendChild(svg);
     img.alt = c.querySelector('h3').textContent;
     img.onload = () => { if (open === i) { art.innerHTML = ''; art.appendChild(img); box.classList.add('has-img'); } };
-    img.src = `assets/famille-${i + 1}.jpg`;
+    img.src = `assets/images/famille-${i + 1}.jpg`;
     zoom.classList.add('open'); zoom.setAttribute('aria-hidden', 'false');
     open = i; seen.add(i); render();
     c.classList.add('ghost');
